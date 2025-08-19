@@ -1,0 +1,211 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color: lightgoldenrodyellow
+
+}
+
+.container{
+    width: 540px;
+    height: 450px;
+    /* border: 1px solid black; */
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+    margin-top: 50px;
+
+}
+
+.main{
+    text-align: center;
+    font-size: x-large;
+}
+.main::first-letter{
+    color: red;
+}
+
+
+.intern{
+    color: rgba(82, 53, 71, 0.4);
+    position: relative;
+    left: 200px;
+    top:30px;
+}
+
+.one{
+    width:250px;
+    height: 220px;
+    box-shadow: 0 0 15px 3px rgba(82, 53, 71, 0.4);
+    margin-left: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+.one:hover > :not(:hover){
+    opacity: 0.3;
+}
+
+.one:hover{
+    transform: scale(1,1);
+}
+
+.one-head{
+    text-align: center;
+    width: 200px;
+    color: black;
+    letter-spacing: 1.5px;
+}
+
+.one-block{
+    /* list-style-type: none; */
+    padding: 0;
+    margin-left: 20px;
+    margin-top: 25px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: small;
+    color: #2F4F4F;
+}
+
+.one-btn{
+    padding: 10px;
+    width: 120px;
+    height: 34px;
+    margin-left: 20px;
+    margin-top: 20px;
+    background-color: lightblue;
+    border-radius: 13px;
+}
+
+.two{
+    width:250px;
+    height: 220px;
+    box-shadow: 0 0 15px 3px rgba(82, 53, 71, 0.4);
+    margin-left: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+.two:hover > :not(:hover){
+    opacity: 0.3;
+}
+
+.two:hover{
+    transform: scale(1,1);
+}
+.two-head{
+    text-align: center;
+    width: 200px;
+    color: black;
+    letter-spacing: 1.5px;
+}
+
+.two-block{
+    padding: 0;
+    margin-left: 20px;
+    margin-top: 25px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: small;
+    color: #2F4F4F;
+}
+
+.two-btn{
+    padding: 10px;
+    width: 120px;
+    height: 34px;
+    margin-left: 20px;
+    margin-top: 20px;
+    background-color: lightblue;
+    border-radius: 13px;
+}
+
+
+.three{
+    width:250px;
+    height: 220px;
+    box-shadow: 0 0 15px 3px rgba(82, 53, 71, 0.4);
+    margin-left: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+.three:hover > :not(:hover){
+    opacity: 0.3;
+}
+
+.three:hover{
+    transform: scale(1,1);
+}
+.three-head{
+    text-align: center;
+    width: 220px;
+    color: black;
+    letter-spacing: 1.5px;
+}
+
+.three-block{
+    padding: 0;
+    margin-left: 20px;
+    margin-top: 25px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: small;
+    color: #2F4F4F;
+}
+
+.three-btn{
+    padding: 10px;
+    width: 120px;
+    height: 34px;
+    margin-left: 20px;
+    margin-top: 20px;
+    background-color: lightblue;
+    border-radius: 13px;
+}
+.four{
+    width:250px;
+    height: 220px;
+    box-shadow: 0 0 15px 3px rgba(82, 53, 71, 0.4);
+    margin-left: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+.four:hover > :not(:hover){
+    opacity: 0.3;
+}
+
+.four:hover{
+    transform: scale(1,1);
+}
+.four-head{
+    text-align: center;
+    width: 220px;
+    color: black;
+    letter-spacing: 1.5px;
+}
+
+.four-block{
+    padding: 0;
+    margin-left: 20px;
+    margin-top: 25px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: small;
+    color: #2F4F4F;
+}
+.four-btn{
+    padding: 10px;
+    width: 120px;
+    height: 34px;
+    margin-left: 20px;
+    margin-top: 20px;
+    background-color: lightblue;
+    border-radius: 13px;
+}
